@@ -1,5 +1,5 @@
 ## Hey there! 👋 ✮⋆˙
-☕ My name's Cass and I'm a Software Engineering student.  (˶ᵔ ᵕ ᵔ˶)
+☕ My name's Cass - I'm a Software Engineering student.  (˶ᵔ ᵕ ᵔ˶)
 
 .✦ ݁˖
 
