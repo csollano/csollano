@@ -1,5 +1,5 @@
 ## Hey there! 👋 ✮⋆˙
-☕ My name's Cass - I'm a Software Engineering student.  
+☕ My name's Cass(andra) - I'm a Software Engineering student.  
 
 [![My Skills](https://skillicons.dev/icons?i=js,html,css,java,vscode,python)](https://skillicons.dev)
 
